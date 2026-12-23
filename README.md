@@ -55,7 +55,7 @@ PC3 ─┘  (2950)    .1     │  R1  │ .1     🔐 MD5      .2   │  R2  │
                    EIGRP AS 1 · key chain "khan"     EIGRP AS 1 · key chain "khan"
 ```
 
-> 📷 Add your screenshot: `![Topology](images/topology.png)`
+![Topology](images/topology.png)
 
 ---
 
@@ -318,6 +318,26 @@ debug eigrp packets                  # lab only — shows authentication failure
 ⬅️ **Previous:** EIGRP Unequal-Cost Load Balancing & Variance
 
 `EIGRP` · `MD5` · `Authentication` · `Key Chain` · `Routing Security` · `Neighbor Adjacency` · `Network Hardening`
+
+---
+
+## 📸 Screenshots
+
+**R1 key chain**
+
+![R1 key chain](images/01-r1-key-chain.png)
+
+**R1 md5 adjacency down**
+
+![R1 md5 adjacency down](images/02-r1-md5-adjacency-down.png)
+
+**R2 md5 adjacency up**
+
+![R2 md5 adjacency up](images/03-r2-md5-adjacency-up.png)
+
+**R1 running config**
+
+![R1 running config](images/04-r1-running-config.png)
 
 ---
 
